@@ -2,7 +2,8 @@
   "installCommand": "cd frontend && npm ci",
   "buildCommand": "cd frontend && mkdir -p public/data && cp leaderboard_data/*.json public/data/ && VITE_LEADERBOARD_ONLY=1 npm run build",
   "outputDirectory": "frontend/dist",
+  "devCommand": "cd frontend && npm run dev -- --port $PORT",
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    { "source": "/((?!@|src/|node_modules/|data/|run-assets/).*)", "destination": "/index.html" }
   ]
 }

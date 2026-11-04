@@ -5,6 +5,6 @@ stress_test
 human_study
 external_inbox
 external_quarantine
+frontend/dist
 frontend/public/run-assets
 frontend/public/data
-frontend/dist

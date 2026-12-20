@@ -22,7 +22,7 @@
       "description": "Optional path to a JSONL index file; each line should be an object with an 'id' field."
     },
     "ids": {
-      "type": "array",
+      "type": ["array", "null"],
       "description": "Optional explicit list of sample IDs to run. If provided, overrides index_path and dataset discovery.",
       "items": {
         "type": "string"

@@ -1,0 +1,118 @@
+{
+  "ref_0001_vs_itself": {
+    "accessibility": {
+      "total_violations_count": 3,
+      "viewports": {
+        "mobile": [
+          "color-contrast:17",
+          "landmark-no-duplicate-banner:1",
+          "landmark-unique:1"
+        ]
+      }
+    },
+    "accessible_form_labels": {
+      "mobile": {
+        "checked": 7,
+        "passed": 7,
+        "reason": null,
+        "score": 1.0
+      }
+    },
+    "accessible_no_keyboard_trap": {
+      "desktop": {
+        "checks": {
+          "escape_closes_popover": true,
+          "focus_returns_to_trigger": true,
+          "no_positive_tabindex": true,
+          "no_tab_trap_detected": false,
+          "shift_tab_moves_focus": false,
+          "tab_exits_to_body_or_null": false
+        },
+        "reason": null,
+        "score": 1
+      }
+    },
+    "layout_similarity": {
+      "viewports": {
+        "desktop": 1.0,
+        "mobile": 1.0,
+        "tablet": 1.0
+      },
+      "weighted_iou": 1.0
+    }
+  },
+  "stress_05_vs_0002": {
+    "accessibility": {
+      "total_violations_count": 6,
+      "viewports": {
+        "mobile": [
+          "color-contrast:1",
+          "empty-heading:1",
+          "heading-order:1",
+          "input-button-name:1",
+          "landmark-one-main:1",
+          "region:10"
+        ]
+      }
+    },
+    "accessible_form_labels": {
+      "mobile": {
+        "checked": 1,
+        "passed": 1,
+        "reason": null,
+        "score": 1.0
+      }
+    },
+    "accessible_no_keyboard_trap": {
+      "desktop": {
+        "checks": null,
+        "reason": "only_2_interactive_elements",
+        "score": null
+      }
+    },
+    "layout_similarity": {
+      "viewports": {
+        "desktop": 0.160842,
+        "mobile": 0.280629,
+        "tablet": 0.169652
+      },
+      "weighted_iou": 0.203708
+    }
+  },
+  "stress_none_responsive_vs_0001": {
+    "accessibility": {
+      "total_violations_count": 4,
+      "viewports": {
+        "mobile": [
+          "html-has-lang:1",
+          "landmark-one-main:1",
+          "page-has-heading-one:1",
+          "region:8"
+        ]
+      }
+    },
+    "accessible_form_labels": {
+      "mobile": {
+        "checked": null,
+        "passed": null,
+        "reason": "no_form_controls_found",
+        "score": null
+      }
+    },
+    "accessible_no_keyboard_trap": {
+      "desktop": {
+        "checks": null,
+        "reason": "only_0_interactive_elements",
+        "score": null
+      }
+    },
+    "layout_similarity": {
+      "viewports": {
+        "desktop": 0.080917,
+        "mobile": 0.089521,
+        "tablet": 0.113434
+      },
+      "weighted_iou": 0.094624
+    }
+  }
+}

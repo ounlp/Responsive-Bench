@@ -24,3 +24,6 @@ results/
 frontend/public/data/
 frontend/public/run-assets/
 dataset/responsivebench.parquet
+
+# TypeScript incremental build cache
+*.tsbuildinfo
